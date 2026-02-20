@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --color-primary: #9d2bee;
+  --color-background-dark: #0f0814;
+}
+
+@layer base {
+  body {
+    @apply bg-background-dark text-slate-100 font-display selection:bg-primary/30;
+  }
+}
+
+.glass-nav {
+  background: rgba(15, 8, 20, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at 50% 50%, rgba(157, 43, 238, 0.15) 0%, rgba(15, 8, 20, 0) 70%);
+}
+
+.feature-card-glow:hover {
+  box-shadow: 0 0 20px rgba(157, 43, 238, 0.2);
+  border-color: rgba(157, 43, 238, 0.5);
+}
